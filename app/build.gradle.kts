@@ -7,7 +7,12 @@ plugins {
 }
 
 android {
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
+
     namespace = "com.bignerdranch.android.codapizza"
 
     defaultConfig {
