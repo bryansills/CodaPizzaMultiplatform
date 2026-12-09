@@ -13,7 +13,7 @@ plugins {
     id("com.android.application") version androidGradlePluginVersion apply false
     id("com.android.library") version androidGradlePluginVersion apply false
     id("com.android.kotlin.multiplatform.library") version androidGradlePluginVersion apply false
-    id("org.jetbrains.compose") version "1.12.2" apply false
+    id("org.jetbrains.compose") version "1.13.0" apply false
     id("org.jetbrains.kotlin.jvm") version kotlinGradlePluginVersion apply false
     id("org.jetbrains.kotlin.multiplatform") version kotlinGradlePluginVersion apply false
     id("org.jetbrains.kotlin.plugin.serialization") version kotlinGradlePluginVersion apply false
