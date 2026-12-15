@@ -7,7 +7,7 @@ pluginManagement {
 }
 plugins {
     val androidGradlePluginVersion = "9.5.3"
-    val kotlinGradlePluginVersion = "2.4.21"
+    val kotlinGradlePluginVersion = "2.5.0"
 
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
     id("com.android.application") version androidGradlePluginVersion apply false
