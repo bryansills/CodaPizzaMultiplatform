@@ -1,5 +1,5 @@
 [versions]
-androidx-activityCompose = "1.13.0"
+androidx-activityCompose = "1.13.1"
 composeMultiplatform = "1.13.0"
 coreKtx = "1.19.1"
 espressoCore = "3.7.0"
